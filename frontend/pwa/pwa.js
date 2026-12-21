@@ -38,7 +38,7 @@ const I18N = {
     success_sub: "Stay where you are if it's safe.",
     success_back: "Back",
     contact_sent_title: "Sharing your location",
-    contact_sent_sub: "Keep this SafeOut page open so your live location keeps updating for them.",
+    contact_sent_sub: "Keep this SafeOut page open so your live location keeps updating for them. If you close it, they still see your last location.",
     // help
     help_h: "Help &amp; info",
     help_sub: "What SafeOut does",
@@ -64,7 +64,38 @@ const I18N = {
     // contacts sheet
     sheet_title: "Alert someone with your live location",
     contact_msg: "I don't feel safe. Follow my live location:",
-    contact_note: "A live map link is sent. Keep this page open so your location keeps updating.",
+    contact_note: "SafeOut sends them the link for you. Keep this page open so your location keeps updating.",
+    contact_send: "Send alert automatically",
+    contact_name_ph: "Your name (optional)",
+    contact_sending: "Sending…",
+    contact_alerted_title: "Alert sent",
+    contact_alerted_sub: "We sent {n} a link to your live location. Keep this SafeOut page open so it keeps updating. If you close it, they still see your last location.",
+    contact_err_number: "Check the number. Use the international format, e.g. +40 7xx xxx xxx.",
+    contact_err_limit: "You've reached the alert limit for now. Send the link yourself:",
+    contact_fallback: "Automatic sending didn't work. Send it by SMS instead:",
+    contact_send_sms: "Send alert via SMS",
+    contact_sms_hint: "Your SMS or WhatsApp app opens with the message and link ready: just press send. Keep this page open so your location keeps updating.",
+    contact_sms_title: "Send the SMS",
+    contact_sms_sub: "Your SMS app should open with the message ready. If it didn't, tap the button. Keep SafeOut open so your location keeps updating.",
+    contact_sms_open: "Open SMS",
+    contact_pc_unavailable: "A computer can't send SMS. Send the alert via WhatsApp.",
+    contact_failed_pc: "Automatic sending didn't work. Send the alert via WhatsApp.",
+    contact_send_wa: "Send alert via WhatsApp",
+    contact_wa_title: "Send the WhatsApp message",
+    contact_wa_sub: "WhatsApp should open with the message ready. If it didn't, tap the button. Keep SafeOut open so your location keeps updating.",
+    contact_wa_open: "Open WhatsApp",
+    contact_use_phone: "For a more precise tracking experience, we recommend using a mobile device.",
+    contact_howto: "Send them a link to your live location by SMS or WhatsApp.",
+    loc_label: "Location",
+    loc_searching: "Looking for your location…",
+    loc_denied: "Location is blocked: allow it for this site in your browser settings.",
+    loc_unavailable: "Location unavailable: turn on your phone's location.",
+    loc_approx: "approximate",
+    share_active: "Sharing your live location",
+    share_stop: "Stop",
+    share_stop_confirm: "Stop sharing your location? Your contacts will see that you stopped.",
+    share_resumed_title: "You're still sharing your location",
+    share_resumed_sub: "SafeOut picked up where it left off and your contacts see your location again. Tap Stop at the top to end it.",
     contacts_open: "Pick from contacts",
     contacts_unsupported: "Your device can't pick contacts from the browser. On Android Chrome this works; on iOS it isn't available yet.",
     sms_body: "I need you to call me NOW. I'm somewhere I don't feel safe."
@@ -98,7 +129,7 @@ const I18N = {
     success_sub: "Rămâi pe loc dacă e sigur.",
     success_back: "Înapoi",
     contact_sent_title: "Îți partajezi locația",
-    contact_sent_sub: "Ține această pagină SafeOut deschisă ca locația ta live să se actualizeze pentru ei.",
+    contact_sent_sub: "Ține această pagină SafeOut deschisă ca locația ta live să se actualizeze pentru ei. Dacă o închizi, văd ultima ta locație.",
     help_h: "Ajutor &amp; info",
     help_sub: "Ce face SafeOut",
     help_who_label: "Cine suntem",
@@ -121,7 +152,38 @@ const I18N = {
     disguise_back: "&larr; înapoi",
     sheet_title: "Anunță pe cineva cu locația ta live",
     contact_msg: "Nu mă simt în siguranță. Urmărește-mi locația live:",
-    contact_note: "Se trimite un link cu harta live. Ține pagina deschisă ca locația să se actualizeze.",
+    contact_note: "SafeOut le trimite linkul în locul tău. Ține pagina deschisă ca locația să se actualizeze.",
+    contact_send: "Trimite alerta automat",
+    contact_name_ph: "Numele tău (opțional)",
+    contact_sending: "Se trimite…",
+    contact_alerted_title: "Alertă trimisă",
+    contact_alerted_sub: "Am trimis către {n} un link cu locația ta live. Ține această pagină SafeOut deschisă ca să se actualizeze. Dacă o închizi, văd ultima ta locație.",
+    contact_err_number: "Verifică numărul. Folosește formatul internațional, ex. +40 7xx xxx xxx.",
+    contact_err_limit: "Ai atins limita de alerte deocamdată. Trimite tu linkul:",
+    contact_fallback: "Trimiterea automată n-a mers. Trimite prin SMS:",
+    contact_send_sms: "Trimite alerta prin SMS",
+    contact_sms_hint: "Se deschide aplicația de SMS sau WhatsApp cu mesajul și linkul gata scrise: apasă doar trimite. Ține pagina deschisă ca locația să se actualizeze.",
+    contact_sms_title: "Trimite SMS-ul",
+    contact_sms_sub: "Aplicația de SMS ar trebui să se deschidă cu mesajul gata scris. Dacă nu s-a deschis, apasă butonul. Ține SafeOut deschis ca locația să se actualizeze.",
+    contact_sms_open: "Deschide SMS",
+    contact_pc_unavailable: "De pe calculator nu se pot trimite SMS-uri. Trimite alerta pe WhatsApp.",
+    contact_failed_pc: "Trimiterea automată n-a mers. Trimite alerta pe WhatsApp.",
+    contact_send_wa: "Trimite alerta pe WhatsApp",
+    contact_wa_title: "Trimite mesajul pe WhatsApp",
+    contact_wa_sub: "WhatsApp ar trebui să se deschidă cu mesajul gata scris. Dacă nu s-a deschis, apasă butonul. Ține SafeOut deschis ca locația să se actualizeze.",
+    contact_wa_open: "Deschide WhatsApp",
+    contact_use_phone: "Pentru o urmărire mai precisă, îți recomandăm să folosești un telefon mobil.",
+    contact_howto: "Trimite-i un link cu locația ta live prin SMS sau WhatsApp.",
+    loc_label: "Locație",
+    loc_searching: "Se caută locația…",
+    loc_denied: "Locația e blocată: permite-o pentru acest site din setările browserului.",
+    loc_unavailable: "Locația nu e disponibilă: pornește locația telefonului.",
+    loc_approx: "aproximativă",
+    share_active: "Îți partajezi locația live",
+    share_stop: "Oprește",
+    share_stop_confirm: "Oprești partajarea locației? Persoanele tale vor vedea că ai oprit-o.",
+    share_resumed_title: "Încă îți partajezi locația",
+    share_resumed_sub: "SafeOut a reluat partajarea și persoanele tale îți văd din nou locația. Apasă „Oprește” sus ca s-o închei.",
     contacts_open: "Alege din agendă",
     contacts_unsupported: "Dispozitivul tău nu poate selecta contacte din browser. Pe Android Chrome funcționează; pe iOS nu este încă disponibil.",
     sms_body: "Am nevoie să mă suni ACUM. Sunt într-un loc unde nu mă simt în siguranță."
@@ -155,7 +217,7 @@ const I18N = {
     success_sub: "Bleib, wo du bist, wenn es sicher ist.",
     success_back: "Zurück",
     contact_sent_title: "Standort wird geteilt",
-    contact_sent_sub: "Lass diese SafeOut-Seite offen, damit dein Live-Standort für sie aktuell bleibt.",
+    contact_sent_sub: "Lass diese SafeOut-Seite offen, damit dein Live-Standort für sie aktuell bleibt. Wenn du sie schließt, sehen sie deinen letzten Standort.",
     help_h: "Hilfe &amp; Info",
     help_sub: "Was SafeOut macht",
     help_who_label: "Wer wir sind",
@@ -178,7 +240,38 @@ const I18N = {
     disguise_back: "&larr; zurück",
     sheet_title: "Jemanden mit deinem Live-Standort alarmieren",
     contact_msg: "Ich fühle mich nicht sicher. Verfolge meinen Live-Standort:",
-    contact_note: "Ein Live-Karten-Link wird gesendet. Lass die Seite offen, damit dein Standort aktuell bleibt.",
+    contact_note: "SafeOut schickt ihnen den Link für dich. Lass die Seite offen, damit dein Standort aktuell bleibt.",
+    contact_send: "Alarm automatisch senden",
+    contact_name_ph: "Dein Name (optional)",
+    contact_sending: "Wird gesendet…",
+    contact_alerted_title: "Alarm gesendet",
+    contact_alerted_sub: "Wir haben {n} einen Link zu deinem Live-Standort geschickt. Lass diese SafeOut-Seite offen, damit er aktuell bleibt. Wenn du sie schließt, sehen sie deinen letzten Standort.",
+    contact_err_number: "Prüfe die Nummer. Nutze das internationale Format, z. B. +40 7xx xxx xxx.",
+    contact_err_limit: "Das Alarm-Limit ist vorerst erreicht. Schick den Link selbst:",
+    contact_fallback: "Automatisches Senden hat nicht geklappt. Schick es per SMS:",
+    contact_send_sms: "Alarm per SMS senden",
+    contact_sms_hint: "Deine SMS- oder WhatsApp-App öffnet sich mit fertiger Nachricht und Link: tippe nur auf Senden. Lass die Seite offen, damit dein Standort aktuell bleibt.",
+    contact_sms_title: "SMS senden",
+    contact_sms_sub: "Deine SMS-App sollte sich mit fertiger Nachricht öffnen. Falls nicht, tippe auf den Button. Lass SafeOut offen, damit dein Standort aktuell bleibt.",
+    contact_sms_open: "SMS öffnen",
+    contact_pc_unavailable: "Ein Computer kann keine SMS senden. Sende den Alarm per WhatsApp.",
+    contact_failed_pc: "Automatisches Senden hat nicht geklappt. Sende den Alarm per WhatsApp.",
+    contact_send_wa: "Alarm per WhatsApp senden",
+    contact_wa_title: "WhatsApp-Nachricht senden",
+    contact_wa_sub: "WhatsApp sollte sich mit fertiger Nachricht öffnen. Falls nicht, tippe auf den Button. Lass SafeOut offen, damit dein Standort aktuell bleibt.",
+    contact_wa_open: "WhatsApp öffnen",
+    contact_use_phone: "Für eine genauere Standortverfolgung empfehlen wir ein Mobilgerät.",
+    contact_howto: "Schick ihnen einen Link zu deinem Live-Standort per SMS oder WhatsApp.",
+    loc_label: "Standort",
+    loc_searching: "Standort wird gesucht…",
+    loc_denied: "Standort blockiert: erlaube ihn für diese Seite in den Browser-Einstellungen.",
+    loc_unavailable: "Standort nicht verfügbar: schalte den Standort deines Handys ein.",
+    loc_approx: "ungefähr",
+    share_active: "Du teilst deinen Live-Standort",
+    share_stop: "Stoppen",
+    share_stop_confirm: "Standortfreigabe beenden? Deine Kontakte sehen, dass du sie beendet hast.",
+    share_resumed_title: "Du teilst deinen Standort weiterhin",
+    share_resumed_sub: "SafeOut hat die Freigabe fortgesetzt, deine Kontakte sehen deinen Standort wieder. Tippe oben auf „Stoppen“, um sie zu beenden.",
     contacts_open: "Aus Kontakten wählen",
     contacts_unsupported: "Dein Gerät kann keine Kontakte aus dem Browser wählen. Auf Android Chrome funktioniert es; auf iOS noch nicht.",
     sms_body: "Bitte ruf mich JETZT an. Ich bin an einem Ort, an dem ich mich nicht sicher fühle."
@@ -231,15 +324,36 @@ async function fetchQRInfo() {
   }
 }
 
-function getLocation() {
+// Browsers decide whether a position comes from GPS, Wi-Fi or the cell network; a web page can
+// only ask for the most accurate source (enableHighAccuracy) and refuse cached positions
+// (maximumAge: 0). The first fix is often coarse and GPS refines it within seconds, so we keep
+// watching and return the most accurate fix seen: as soon as one is good enough, or after maxWaitMs.
+const GPS_ACCURACY_M = 50;           // fixes at least this accurate are treated as GPS
+const toLoc = (p) => ({
+  lat: p.coords.latitude, lng: p.coords.longitude, accuracy: p.coords.accuracy,
+  method: p.coords.accuracy <= GPS_ACCURACY_M ? 'gps' : 'wifi',
+});
+
+function getLocation({ maxWaitMs = 8000, goodEnoughM = 25 } = {}) {
   return new Promise(resolve => {
-    if (!navigator.geolocation) return resolve({ lat: null, lng: null, accuracy: null, method: 'unavailable' });
-    navigator.geolocation.getCurrentPosition(
-      p => resolve({ lat: p.coords.latitude, lng: p.coords.longitude, accuracy: p.coords.accuracy, method: p.coords.accuracy < 50 ? 'gps' : 'wifi' }),
-      () => resolve({ lat: null, lng: null, accuracy: null, method: 'unavailable' }),
-      // first GPS fix on a phone can take 10-30s; 5s was too short and often returned null
-      { enableHighAccuracy: true, timeout: 15000, maximumAge: 30000 }
+    if (!navigator.geolocation) return resolve({ ...NO_LOCATION });
+    let best = null, done = false, watchId = null, timer = null;
+    const finish = () => {
+      if (done) return;
+      done = true;
+      if (watchId !== null) navigator.geolocation.clearWatch(watchId);
+      clearTimeout(timer);
+      resolve(best ? toLoc(best) : { ...NO_LOCATION });
+    };
+    watchId = navigator.geolocation.watchPosition(
+      p => {
+        if (!best || p.coords.accuracy < best.coords.accuracy) best = p;
+        if (p.coords.accuracy <= goodEnoughM) finish();
+      },
+      err => { if (err.code === err.PERMISSION_DENIED) finish(); },   // other errors: keep waiting
+      { enableHighAccuracy: true, maximumAge: 0, timeout: maxWaitMs }
     );
+    timer = setTimeout(finish, maxWaitMs);
   });
 }
 
@@ -257,7 +371,7 @@ async function capturePhoto(facing) {
     canvas.height = video.videoHeight || 480;
     canvas.getContext('2d').drawImage(video, 0, 0, canvas.width, canvas.height);
     stream.getTracks().forEach(t => t.stop());
-    return canvas.toDataURL('image/jpeg', 0.7);
+    return await new Promise(resolve => canvas.toBlob(resolve, 'image/jpeg', 0.7));
   } catch (e) { return null; }
 }
 
@@ -279,29 +393,44 @@ async function captureAudio(seconds) {
     rec.stop();
     await done;
     stream.getTracks().forEach(t => t.stop());
-    const blob = new Blob(chunks, { type: chunks[0] ? chunks[0].type : 'audio/webm' });
-    return await new Promise(resolve => { const fr = new FileReader(); fr.onloadend = () => resolve(fr.result); fr.readAsDataURL(blob); });
+    if (!chunks.length) return null;
+    return new Blob(chunks, { type: rec.mimeType || chunks[0].type || 'audio/webm' });
   } catch (e) { return null; }
 }
 
-async function uploadEvidence(incidentId, photos, audio) {
-  if (!incidentId) return;
+// Uploads the captured Blobs as raw files. The update_token proves this device created the incident.
+async function uploadEvidence(incidentId, updateToken, photos, audio) {
+  if (!incidentId || !updateToken) return;
   const uploads = [];
-  if (photos && photos.back) uploads.push(api.addEvidence({ incident_id: incidentId, file_type: 'photo', storage_url: photos.back }));
-  if (photos && photos.front) uploads.push(api.addEvidence({ incident_id: incidentId, file_type: 'photo', storage_url: photos.front }));
-  if (audio) uploads.push(api.addEvidence({ incident_id: incidentId, file_type: 'audio', storage_url: audio }));
-  await Promise.allSettled(uploads);
+  if (photos && photos.back) uploads.push(api.uploadEvidence(incidentId, 'photo', photos.back, updateToken));
+  if (photos && photos.front) uploads.push(api.uploadEvidence(incidentId, 'photo', photos.front, updateToken));
+  if (audio) uploads.push(api.uploadEvidence(incidentId, 'audio', audio, updateToken));
+  const results = await Promise.allSettled(uploads);
+  results.filter(r => r.status === 'rejected').forEach(r => console.warn('Evidence upload failed:', r.reason));
 }
 
 // ---- 4. Record incident (POST /incidents) ----
+const sleep = (ms) => new Promise(r => setTimeout(r, ms));
+// Phones and tablets (iPadOS reports itself as a Mac with a touch screen).
+const IS_MOBILE = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)
+  || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+const NO_LOCATION = { lat: null, lng: null, accuracy: null, method: 'unavailable' };
+
+function qrFixedLocation() {
+  if (currentQRInfo && currentQRInfo.latitude != null && currentQRInfo.longitude != null) {
+    return { lat: Number(currentQRInfo.latitude), lng: Number(currentQRInfo.longitude), accuracy: 5, method: 'qr_fixed' };
+  }
+  return null;
+}
+
 async function recordIncident(situationType, extra = {}) {
   // Use a pre-fetched fix if given, else the QR's fixed coordinates, else live GPS.
   let loc;
   if (extra.__loc) {
     loc = extra.__loc;
     delete extra.__loc;
-  } else if (currentQRInfo && currentQRInfo.latitude && currentQRInfo.longitude) {
-    loc = { lat: Number(currentQRInfo.latitude), lng: Number(currentQRInfo.longitude), accuracy: 5, method: 'qr_fixed' };
+  } else if (qrFixedLocation()) {
+    loc = qrFixedLocation();
   } else {
     loc = await getLocation();
   }
@@ -321,7 +450,8 @@ async function recordIncident(situationType, extra = {}) {
   };
 
   try {
-    return await api.createIncident(data);
+    // keepalive: the request completes even if the dialer/WhatsApp backgrounds the page.
+    return await api.createIncident(data, { keepalive: true });
   } catch (error) {
     console.error('Incident POST failed:', error);
     return null;
@@ -337,11 +467,20 @@ function showScreen(id) {
 function goHome() { closeSheet(); showScreen('screen-main'); }
 function showHelp() { showScreen('screen-help'); }
 
-function setSuccess(title, sub) {
+// action: optional { href, label, newTab } for a link button (e.g. "Open SMS").
+function setSuccess(title, sub, action = null) {
   const t = document.querySelector('#screen-success [data-i18n="success_title"]');
   const s = document.querySelector('#screen-success [data-i18n="success_sub"]');
+  const a = document.getElementById('successAction');
   if (t) t.textContent = title;
   if (s) s.textContent = sub;
+  if (a) {
+    a.hidden = !action;
+    if (action) {
+      a.href = action.href; a.textContent = action.label;
+      if (action.newTab) { a.target = '_blank'; a.rel = 'noopener'; } else { a.removeAttribute('target'); a.removeAttribute('rel'); }
+    } else { a.removeAttribute('href'); }
+  }
 }
 
 // ---- 6. Minimal action screen ----
@@ -387,65 +526,250 @@ async function confirmAct() {
   if (vmsg) extra.victim_message = vmsg;
   if (live) extra.live_tracking = true;
 
+  // Start capturing evidence right away, in parallel with creating the incident: the dialer
+  // takes over the screen within a second, and browsers may pause the camera/mic after that.
+  const photosP = withEvidence ? captureBothPhotos().catch(() => null) : null;
+  const audioP = withEvidence ? captureAudio(5).catch(() => null) : null;
+
+  // Create the incident immediately. Don't wait for a GPS fix (that can take 15 s): use the
+  // QR code's fixed location if it has one, and let live tracking send GPS as soon as it arrives.
+  if (live) extra.__loc = qrFixedLocation() || NO_LOCATION;
   const res = await recordIncident(stype, extra);
-  const incidentId = res ? res.id : null;
 
   // Live location: keep sending the victim's position to dispatch while the page stays open.
   if (live && res && res.id && res.update_token) {
-    startLiveTracking(res.id, res.update_token, res.city);
+    startLiveTracking(res.id, res.update_token, res.city, accuracyOf(res), res.share_token);
   }
 
-  if (withEvidence && incidentId) {
-    Promise.all([captureBothPhotos(), captureAudio(5)])
-      .then(([photos, audio]) => uploadEvidence(incidentId, photos, audio))
-      .catch(err => console.warn('Could not collect media evidence:', err));
+  // Upload each file as soon as it is captured (photos take ~1 s, audio 5 s).
+  if (withEvidence && res && res.id && res.update_token) {
+    await Promise.allSettled([
+      photosP.then(photos => uploadEvidence(res.id, res.update_token, photos, null)),
+      audioP.then(audio => uploadEvidence(res.id, res.update_token, null, audio)),
+    ]);
   }
 }
 
 // ---- 6b. Live location tracking (112 / 119) ----
 // Sends the victim's position to the server as it changes, so dispatch can follow
-// the moving dot even if the victim can't say where they are. Works only while the
-// page stays open (browser limitation); auto-stops after 30 minutes.
-let liveWatchId = null, liveStopTimer = null, liveLastSent = 0;
-let liveIncidentId = null, liveToken = null, liveCity = null;
+// the moving dot even if the victim can't say where they are. Browsers only allow this
+// while the page is open and visible. When it is hidden or closed, the last position is
+// sent one final time, and the contact's map shows it as the last known location.
+const HEARTBEAT_MS = 30000;   // fresh fix even when standing still, so the map isn't "stale"
+let liveWatchId = null, liveHeartbeat = null, liveLastSent = 0, liveLastAccuracy = Infinity;
+let liveIncidentId = null, liveToken = null, liveCity = null, liveLatestPos = null, liveSentPos = null;
 
-function sendFix(pos) {
+function sendFix(pos, { keepalive = false } = {}) {
   if (liveIncidentId == null || !liveToken) return;
+  liveLastSent = Date.now();
+  liveSentPos = pos;
+  liveLastAccuracy = pos.coords.accuracy;
   api.updateLocation(liveIncidentId, {
     latitude: pos.coords.latitude,
     longitude: pos.coords.longitude,
     location_accuracy_m: pos.coords.accuracy,
     update_token: liveToken,
     city: liveCity
-  }).catch(() => {});
+  }, { keepalive }).catch((e) => {
+    // Stopped from another tab or device: stop here too.
+    if (e && e.status === 409) endShare();
+  });
 }
 
-function startLiveTracking(incidentId, token, city) {
+// Page hidden (screen locked, app switched) or closing: send the latest position one last
+// time. keepalive lets the request finish after the page is gone.
+function sendLastKnown() {
+  if (!liveLatestPos || liveWatchId === null) return;
+  // Hiding and closing often come together: don't send the same position twice.
+  if (liveLatestPos === liveSentPos && Date.now() - liveLastSent < 2000) return;
+  sendFix(liveLatestPos, { keepalive: true });
+}
+
+// Send at most one update every 8 s, except when accuracy improves a lot (e.g. GPS locks on
+// after a coarse network fix): then send right away, at most every 1 s. A fix much worse than
+// one sent in the last 30 s is skipped, so a coarse network fix never overwrites a GPS fix.
+function shouldSend(pos) {
+  const since = Date.now() - liveLastSent;
+  const acc = pos.coords.accuracy;
+  if (since < 30000 && acc > Math.max(liveLastAccuracy * 2, GPS_ACCURACY_M)) return false;
+  if (since >= 8000) return true;
+  return since >= 1000 && acc < liveLastAccuracy / 2;
+}
+
+// Accuracy (metres) of the location the incident was created with; pg numerics arrive as strings.
+const accuracyOf = (inc) => (inc && inc.latitude != null && inc.location_accuracy_m != null ? Number(inc.location_accuracy_m) : undefined);
+
+// initialAccuracy: accuracy of the fix the incident was created with, if any.
+// shareToken: the contact's link token, remembered so a reloaded page can resume the share.
+function startLiveTracking(incidentId, token, city, initialAccuracy, shareToken = null) {
   stopLiveTracking();
   if (!navigator.geolocation) return;
-  liveIncidentId = incidentId; liveToken = token; liveCity = city; liveLastSent = 0;
+  liveIncidentId = incidentId; liveToken = token; liveCity = city;
+  saveShare({ id: incidentId, update_token: token, city, share_token: shareToken });
+  showShareBar(true);
+  setLocState(Number.isFinite(initialAccuracy) ? 'ok' : 'searching', Number.isFinite(initialAccuracy) ? initialAccuracy : null);
+  const hasFix = Number.isFinite(initialAccuracy);
+  liveLastSent = hasFix ? Date.now() : 0;
+  liveLastAccuracy = hasFix ? initialAccuracy : Infinity;
   liveWatchId = navigator.geolocation.watchPosition(
-    pos => {
-      const now = Date.now();
-      if (now - liveLastSent < 8000) return;   // throttle: at most one update / 8s
-      liveLastSent = now;
-      sendFix(pos);
+    pos => { liveLatestPos = pos; setLocState('ok', pos.coords.accuracy); if (shouldSend(pos)) sendFix(pos); },
+    err => {
+      if (err.code === err.PERMISSION_DENIED) setLocState('denied');
+      else if (!liveLatestPos) setLocState('unavailable');
     },
-    () => {},
-    { enableHighAccuracy: true, maximumAge: 5000, timeout: 20000 }
+    { enableHighAccuracy: true, maximumAge: 0, timeout: 20000 }
   );
-  liveStopTimer = setTimeout(stopLiveTracking, 30 * 60 * 1000);
+  // The phone only reports a new position when it moves; ask for one regularly so the
+  // contact can tell "standing still" from "page closed".
+  liveHeartbeat = setInterval(() => {
+    if (document.visibilityState !== 'visible' || Date.now() - liveLastSent < HEARTBEAT_MS - 1000) return;
+    // A phone that hasn't moved may not produce a new fix; then resend the latest one. It is
+    // still where the phone is, and the update tells the contact the page is still open.
+    navigator.geolocation.getCurrentPosition(
+      pos => { liveLatestPos = pos; sendFix(pos); },
+      () => { if (liveLatestPos) sendFix(liveLatestPos); },
+      { enableHighAccuracy: true, timeout: 10000, maximumAge: 0 }
+    );
+  }, HEARTBEAT_MS / 2);   // check twice per period, so a slow fix can't stretch the gap much
+}
+
+// ---- 6c. Remembering the share across reloads ----
+// Phones often discard a background tab (e.g. while WhatsApp is open) and reload it later,
+// which used to lose the share. The active share is kept in localStorage and resumed when
+// SafeOut opens again, until the person taps Stop.
+const SHARE_KEY = 'safeout_share';
+function saveShare(share) { try { localStorage.setItem(SHARE_KEY, JSON.stringify(share)); } catch (e) { /* private mode */ } }
+function clearShare() { try { localStorage.removeItem(SHARE_KEY); } catch (e) { /* ignore */ } }
+function loadShare() {
+  try {
+    const s = JSON.parse(localStorage.getItem(SHARE_KEY) || 'null');
+    return s && Number.isInteger(s.id) && typeof s.update_token === 'string' && typeof s.city === 'string' ? s : null;
+  } catch (e) { return null; }
+}
+function showShareBar(show) {
+  const bar = document.getElementById('shareBar');
+  if (bar) bar.hidden = !show;
+}
+
+function resumeShare() {
+  const share = loadShare();
+  if (!share) return;
+  if (share.share_token) contactIncident = { id: share.id, update_token: share.update_token, share_token: share.share_token, city: share.city };
+  startLiveTracking(share.id, share.update_token, share.city, undefined, share.share_token || null);
+  const d = I18N[CUR_LANG];
+  setSuccess(d.share_resumed_title, d.share_resumed_sub);
+  showScreen('screen-success');
+}
+
+// Ends the share on this device; the contact's map keeps the last location, marked stopped.
+function endShare() {
+  stopLiveTracking();
+  clearShare();
+  contactIncident = null;
+  showShareBar(false);
+}
+
+async function stopSharing() {
+  const share = loadShare();
+  if (!window.confirm(I18N[CUR_LANG].share_stop_confirm)) return;
+  endShare();
+  if (share) {
+    api.stopSharing(share.id, { update_token: share.update_token, city: share.city }, { keepalive: true }).catch(() => {});
+  }
+  goHome();
 }
 
 function stopLiveTracking() {
   if (liveWatchId !== null && navigator.geolocation) navigator.geolocation.clearWatch(liveWatchId);
-  liveWatchId = null; liveIncidentId = null; liveToken = null; liveCity = null;
-  if (liveStopTimer) { clearTimeout(liveStopTimer); liveStopTimer = null; }
+  liveWatchId = null; liveIncidentId = null; liveToken = null; liveCity = null; liveLatestPos = null;
+  if (liveHeartbeat) { clearInterval(liveHeartbeat); liveHeartbeat = null; }
 }
 
 // ---- 7. Contact sheet ("Call somebody" / "Anunță pe cineva") ----
-// Sends a trusted contact a LIVE location link (via WhatsApp or SMS) and keeps
-// the victim's position updating on the server while the page stays open.
+// How the trusted contact is alerted depends on what is possible:
+//  - the server can send (GET /messaging/status): SafeOut texts the live link itself and the
+//    person stays on this page;
+//  - it can't, on a phone: the phone's SMS app opens with the message and link filled in;
+//  - it can't, on a computer: explain that, since a computer can't send SMS.
+// The position keeps updating on the server while this page is open.
+let contactIncident = null;   // one incident (and one tracking link) for every contact alerted
+let sheetLocator = null;      // location lookup started when the sheet opens
+let messagingStatusP = null;  // cached GET /messaging/status
+let sheetMode = 'auto';       // 'auto' | 'sms' | 'unavailable'
+
+// Watches the position and keeps the best recent fix. Unlike getLocation(), it never throws a
+// fix away: whatever it has when the person taps "send" is used.
+function startLocator() {
+  const s = { best: null, state: 'searching', watchId: null, waiters: [] };
+  const wake = () => s.waiters.splice(0).forEach(f => f());
+  if (!navigator.geolocation) { s.state = 'unavailable'; return s; }
+  s.watchId = navigator.geolocation.watchPosition(
+    p => {
+      const b = s.best;
+      if (!b || p.coords.accuracy <= b.coords.accuracy || p.timestamp - b.timestamp > 30000) s.best = p;
+      s.state = 'ok';
+      setLocState('ok', s.best.coords.accuracy);
+      wake();
+    },
+    err => {
+      if (err.code === err.PERMISSION_DENIED) { s.state = 'denied'; setLocState('denied'); wake(); }
+      else if (!s.best) { s.state = 'unavailable'; setLocState('unavailable'); }
+    },
+    { enableHighAccuracy: true, maximumAge: 0, timeout: 30000 }
+  );
+  return s;
+}
+function stopLocator(s) {
+  if (s && s.watchId !== null && navigator.geolocation) navigator.geolocation.clearWatch(s.watchId);
+}
+// Resolves as soon as there is a fix (or location is blocked), or after maxMs.
+function waitForFix(s, maxMs) {
+  if (s.best || s.state === 'denied' || s.state === 'unavailable' && !navigator.geolocation) return Promise.resolve();
+  return new Promise(r => { s.waiters.push(r); setTimeout(r, maxMs); });
+}
+
+// Location status, shown in the sheet and in the sharing bar, so a blocked or approximate
+// location is never silent.
+let locState = { state: 'searching', accuracy: null };
+function fmtAccuracy(m) {
+  const d = I18N[CUR_LANG];
+  const txt = m < 1000 ? '±' + Math.round(m) + ' m' : '±' + (m / 1000).toFixed(1) + ' km';
+  return m > 100 ? txt + ' (' + d.loc_approx + ')' : txt;
+}
+function locStateText() {
+  const d = I18N[CUR_LANG];
+  if (locState.state === 'ok' && locState.accuracy != null) return d.loc_label + ' ' + fmtAccuracy(locState.accuracy);
+  return d['loc_' + locState.state] || d.loc_searching;
+}
+function setLocState(state, accuracy = null) {
+  locState = { state, accuracy };
+  const text = locStateText();
+  const bad = state === 'denied' || state === 'unavailable';
+  ['contactLoc', 'shareLoc'].forEach(id => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.textContent = text;
+    el.classList.toggle('err', bad);
+  });
+}
+
+function setSheetMode(mode) {
+  sheetMode = mode;
+  const d = I18N[CUR_LANG];
+  const alertBtn = document.getElementById('contactAlertBtn');
+  const smsBtn = document.getElementById('contactSmsBtn');
+  const note = document.getElementById('contactNote');
+  if (alertBtn) { alertBtn.hidden = mode !== 'auto'; alertBtn.disabled = false; }
+  if (smsBtn) { smsBtn.hidden = mode !== 'sms'; smsBtn.disabled = false; }
+  const waBtn = document.getElementById('contactWaBtn');
+  if (waBtn) { waBtn.hidden = false; waBtn.disabled = false; }   // WhatsApp works everywhere
+  if (note) {
+    note.hidden = mode === 'unavailable';
+    note.textContent = mode === 'sms' ? d.contact_sms_hint : d.contact_note;
+  }
+  if (mode === 'unavailable') setContactStatus(d.contact_pc_unavailable);
+}
+
 function openSheet() {
   const sheet = document.getElementById('sheetOverlay');
   if (!sheet) return;
@@ -457,11 +781,42 @@ function openSheet() {
       ? `<button class="contact-pick" onclick="pickContact()">${d.contacts_open}</button>`
       : '';
   }
+  const name = document.getElementById('contactSender');
+  if (name) name.placeholder = d.contact_name_ph;
+  setContactStatus('');
+  // On a computer, recommend the phone: no GPS, so the shared location is only approximate.
+  const pcNote = document.getElementById('contactPcNote');
+  if (pcNote) { pcNote.hidden = IS_MOBILE; pcNote.textContent = d.contact_use_phone; }
+
+  // Start looking for a fix now, while the person types the number, so the incident (and
+  // the contact's map) has a location from the start.
+  if (liveWatchId === null && !qrFixedLocation()) {
+    if (!sheetLocator) sheetLocator = startLocator();
+    setLocState(sheetLocator.state, sheetLocator.best ? sheetLocator.best.coords.accuracy : null);
+  } else {
+    setLocState(locState.state, locState.accuracy);
+  }
+
+  // Choose the action before the person taps.
+  ['contactAlertBtn', 'contactSmsBtn', 'contactWaBtn'].forEach(id => {
+    const b = document.getElementById(id);
+    if (b) b.disabled = true;
+  });
+  if (!messagingStatusP) messagingStatusP = api.messagingStatus().catch(() => ({ available: false }));
+  messagingStatusP.then(st => setSheetMode(st && st.available ? 'auto' : IS_MOBILE ? 'sms' : 'unavailable'));
+
   sheet.classList.add('open');
 }
 function closeSheet() {
   const sheet = document.getElementById('sheetOverlay');
   if (sheet) sheet.classList.remove('open');
+}
+
+function setContactStatus(text, isError = false) {
+  const el = document.getElementById('contactStatus');
+  if (!el) return;
+  el.textContent = text;
+  el.classList.toggle('err', isError);
 }
 
 // Android only: fill the number field from the address book.
@@ -475,42 +830,155 @@ async function pickContact() {
   } catch (e) { /* cancelled */ }
 }
 
-// Send the live-location link through WhatsApp or SMS, and start live tracking.
-async function sendToContact(channel) {
+// Creates the contact incident once, with the best location found so far (waiting at most
+// maxWaitMs if there is none yet), and makes sure live tracking runs for it.
+async function ensureContactIncident({ maxWaitMs = 5000 } = {}) {
+  if (!contactIncident) {
+    let loc = qrFixedLocation();
+    let seed = null;
+    if (!loc) {
+      if (!sheetLocator) sheetLocator = startLocator();
+      await waitForFix(sheetLocator, maxWaitMs);
+      seed = sheetLocator.best;
+      loc = seed ? toLoc(seed) : { ...NO_LOCATION };
+    }
+    const res = await recordIncident('contact', { live_tracking: true, __loc: loc });
+    if (!(res && res.id && res.update_token && res.share_token)) return { failed: true, loc };
+    contactIncident = res;
+    stopLocator(sheetLocator);
+    startLiveTracking(res.id, res.update_token, res.city, accuracyOf(res), res.share_token);
+    // Hand the fix over, so it is sent even if the person leaves before the next one arrives.
+    if (seed && !liveLatestPos) liveLatestPos = seed;
+    sheetLocator = null;
+  } else if (liveIncidentId !== contactIncident.id) {
+    startLiveTracking(contactIncident.id, contactIncident.update_token, contactIncident.city,
+      accuracyOf(contactIncident), contactIncident.share_token);
+  }
+  return contactIncident;
+}
+
+function readContactNumber() {
   const d = I18N[CUR_LANG];
   const input = document.getElementById('contactNumber');
-  const raw = input ? input.value.trim() : '';
+  const phone = input ? input.value.trim() : '';
+  if (phone.replace(/\D/g, '').length < 6) {   // the server does the real validation
+    setContactStatus(d.contact_err_number, true);
+    if (input) input.focus();
+    return null;
+  }
+  return phone;
+}
 
-  // Get a reliable fix FIRST, so the incident is created WITH a location —
-  // otherwise the contact's link just shows "waiting for location" forever.
-  const loc = await getLocation();
+// Automatic path: the server sends the alert; the page stays here.
+async function alertContact() {
+  const d = I18N[CUR_LANG];
+  const nameInput = document.getElementById('contactSender');
+  const btn = document.getElementById('contactAlertBtn');
+  const phone = readContactNumber();
+  if (!phone) return;
 
-  const res = await recordIncident('contact', { live_tracking: true, __loc: loc });
+  if (btn) btn.disabled = true;
+  setContactStatus(d.contact_sending);
+  try {
+    const inc = await ensureContactIncident();
+    if (!inc || inc.failed) throw new Error('incident not created');
+
+    const res = await api.notifyContact(inc.id, inc.update_token, {
+      phone, lang: CUR_LANG, sender_name: nameInput ? nameInput.value.trim() : '',
+    });
+    api.recordContactPing().catch(() => {});
+    setSuccess(d.contact_alerted_title, d.contact_alerted_sub.replace('{n}', res && res.recipient ? res.recipient : phone));
+    const input = document.getElementById('contactNumber');
+    if (input) input.value = '';
+    closeSheet();
+    showScreen('screen-success');
+  } catch (e) {
+    if (e && e.status === 400) {
+      setContactStatus(d.contact_err_number, true);
+    } else if (IS_MOBILE) {
+      setSheetMode('sms');
+      setContactStatus(e && e.status === 429 ? d.contact_err_limit : d.contact_fallback, true);
+    } else {
+      setContactStatus(d.contact_failed_pc, true);   // the WhatsApp button stays available
+    }
+  } finally {
+    if (btn) btn.disabled = false;
+  }
+}
+
+function smsUrl(number, body) {
+  const num = number.replace(/[^\d+]/g, '');
+  const sep = /(iPhone|iPad|Macintosh)/.test(navigator.userAgent) ? '&' : '?';
+  return 'sms:' + num + sep + 'body=' + encodeURIComponent(body);
+}
+
+// Creates the incident (short wait only: the phone may refuse to open another app long after
+// the tap) and returns the message with the live link.
+async function prepareContactMessage() {
+  const d = I18N[CUR_LANG];
+  const inc = await ensureContactIncident({ maxWaitMs: 2000 });
   let link = '';
-  if (res && res.id && res.share_token) {
-    link = window.location.origin + '/track?t=' + encodeURIComponent(res.share_token);
-    if (res.update_token) startLiveTracking(res.id, res.update_token, res.city);
-  } else if (loc.lat && loc.lng) {
-    link = 'https://maps.google.com/?q=' + loc.lat + ',' + loc.lng;   // fallback: static link
+  if (inc && !inc.failed) {
+    link = window.location.origin + '/track?t=' + encodeURIComponent(inc.share_token);
+  } else if (inc && inc.loc && inc.loc.lat && inc.loc.lng) {
+    link = 'https://maps.google.com/?q=' + inc.loc.lat + ',' + inc.loc.lng;   // static link
   }
   api.recordContactPing().catch(() => {});
+  return d.contact_msg + (link ? ' ' + link : '') + ' (SafeOut)';
+}
 
-  const body = d.contact_msg + (link ? ' ' + link : '') + ' (SafeOut)';
+// WhatsApp, on any device and whether or not automatic sending works.
+// Phone: the whatsapp:// app link hands over to the app and leaves this page loaded.
+// Computer: WhatsApp Web opens in a new tab, never in this one (that would stop tracking).
+async function sendViaWhatsApp() {
+  const d = I18N[CUR_LANG];
+  const phone = readContactNumber();
+  if (!phone) return;
+  const btn = document.getElementById('contactWaBtn');
+  if (btn) btn.disabled = true;
+  setContactStatus(d.contact_sending);
 
-  // Show the "keep this page open" screen first, so it's what the victim sees on return.
-  setSuccess(d.contact_sent_title, d.contact_sent_sub);
+  const text = encodeURIComponent(await prepareContactMessage());
+  let wa = phone.replace(/\D/g, '');
+  if (wa.startsWith('00')) wa = wa.slice(2);
+  else if (wa.startsWith('0')) wa = '40' + wa.slice(1);   // Romanian local -> international
+  const url = IS_MOBILE ? 'whatsapp://send?phone=' + wa + '&text=' + text
+                        : 'https://wa.me/' + wa + '?text=' + text;
+
+  // The "Open WhatsApp" button always works, even if the automatic opening below is blocked.
+  setSuccess(d.contact_wa_title, d.contact_wa_sub, { href: url, label: d.contact_wa_open, newTab: !IS_MOBILE });
   showScreen('screen-success');
   closeSheet();
-
-  if (channel === 'whatsapp') {
-    let wa = raw.replace(/\D/g, '');
-    if (wa.startsWith('0')) wa = '40' + wa.slice(1);   // Romanian local -> international
-    window.location.href = 'https://wa.me/' + wa + '?text=' + encodeURIComponent(body);
+  setContactStatus('');
+  if (btn) btn.disabled = false;
+  if (IS_MOBILE) {
+    window.location.href = url;
   } else {
-    const num = raw.replace(/\s+/g, '');
-    const sep = /(iPhone|iPad|Macintosh)/.test(navigator.userAgent) ? '&' : '?';
-    window.location.href = 'sms:' + num + sep + 'body=' + encodeURIComponent(body);
+    const win = window.open(url, '_blank');
+    if (win) win.opener = null;
   }
+}
+
+// Phone without automatic sending: open the SMS app with the message and live link filled in.
+// The SMS app is a separate app, so this page stays loaded underneath.
+async function sendViaSms() {
+  const d = I18N[CUR_LANG];
+  const phone = readContactNumber();
+  if (!phone) return;
+  const btn = document.getElementById('contactSmsBtn');
+  if (btn) btn.disabled = true;
+  setContactStatus(d.contact_sending);
+
+  const url = smsUrl(phone, await prepareContactMessage());
+
+  // The success screen also has an "Open SMS" button: a tap on it always works, even if the
+  // phone blocked the automatic opening below.
+  setSuccess(d.contact_sms_title, d.contact_sms_sub, { href: url, label: d.contact_sms_open });
+  showScreen('screen-success');
+  closeSheet();
+  setContactStatus('');
+  if (btn) btn.disabled = false;
+  window.location.href = url;
 }
 
 // ---- 7b. "Get me out" -> map + nearest safe places ----
@@ -645,7 +1113,10 @@ window.confirmAct = confirmAct;
 window.openSheet = openSheet;
 window.closeSheet = closeSheet;
 window.pickContact = pickContact;
-window.sendToContact = sendToContact;
+window.sendViaSms = sendViaSms;
+window.sendViaWhatsApp = sendViaWhatsApp;
+window.alertContact = alertContact;
+window.stopSharing = stopSharing;
 window.showEscort = showEscort;
 window.openDirections = openDirections;
 window.mapsSearch = mapsSearch;
@@ -654,15 +1125,18 @@ window.mapsSearch = mapsSearch;
 document.addEventListener('DOMContentLoaded', () => {
   initLang();
   fetchQRInfo();
+  resumeShare();
 
   // When the victim returns to SafeOut (after opening WhatsApp/the dialer), push a
   // fresh position immediately so the contact's live link resumes updating.
+  window.addEventListener('pagehide', sendLastKnown);
   document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') { sendLastKnown(); return; }
     if (document.visibilityState === 'visible' && liveWatchId !== null && navigator.geolocation) {
       liveLastSent = 0;
       navigator.geolocation.getCurrentPosition(
-        p => sendFix(p), () => {},
-        { enableHighAccuracy: true, timeout: 15000, maximumAge: 10000 }
+        p => { liveLatestPos = p; sendFix(p); }, () => {},
+        { enableHighAccuracy: true, timeout: 15000, maximumAge: 0 }
       );
     }
   });
